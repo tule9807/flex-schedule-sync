@@ -101,8 +101,8 @@ Bản này đã được thử bằng trang mô phỏng, gồm ghép website v�
 
 ## Tác giả và giấy phép
 
-- **Tác giả:** Lê Ngọc Tú ([@tule9807](https://github.com/tule9807))
-- **Giấy phép:** Mã nguồn của FlexSchedule (Lịch Gọn) phát hành theo giấy phép **GNU Affero General Public License v3.0 (AGPL-3.0)**. Xem chi tiết tại [LICENSE](LICENSE).
+- **Bản quyền:** `Copyright (c) 2026 Lê Ngọc Tú` ([@tule9807](https://github.com/tule9807)) — xem thêm [NOTICE](NOTICE).
+- **Giấy phép:** Mã nguồn của FlexSchedule (Lịch Gọn) phát hành theo giấy phép **GNU Affero General Public License v3.0 (AGPL-3.0)**. Xem nguyên văn tại [LICENSE](LICENSE).
 - Biểu tượng [Lucide](https://github.com/lucide-icons/lucide) và phông [Spectral](https://github.com/google/fonts/tree/main/ofl/spectral) đi kèm giấy phép trong `app/assets/`.
 - Nếu fork dự án sang tên miền khác, cập nhật `externally_connectable.matches` trong `manifest.json` và `OFFICIAL_SITE` / `CUSTOM_ORIGINS` trong `app/background.js`.
 
