@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "FlexSchedule (Lịch Gọn) • Dynamic Schedule Sync",
+  "short_name": "FlexSchedule",
+  "version": "0.6.0",
+  "author": "Lê Ngọc Tú",
+  "homepage_url": "https://github.com/tule9807/flex-schedule-sync",
+  "description": "Gom lịch học, deadline từ Zalo Web, LMS và bảng công việc về một lịch trình linh hoạt ngay trên laptop.",
+  "icons": {
+    "16": "app/assets/icon-16.png",
+    "48": "app/assets/icon-48.png",
+    "128": "app/assets/icon-128.png"
+  },
+  "permissions": [
+    "scripting",
+    "storage",
+    "activeTab",
+    "alarms",
+    "notifications"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "action": {
+    "default_title": "Mở FlexSchedule (Lịch Gọn)",
+    "default_icon": {
+      "16": "app/assets/icon-16.png",
+      "48": "app/assets/icon-48.png"
+    }
+  },
+  "background": {
+    "service_worker": "app/background.js"
+  },
+  "externally_connectable": {
+    "matches": [
+      "https://tule9807.github.io/flex-schedule-sync/*",
+      "http://127.0.0.1/*",
+      "http://localhost/*"
+    ]
+  }
+}

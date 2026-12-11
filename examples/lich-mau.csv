@@ -1,0 +1,4 @@
+id,title,kind,start,due,minutes,location
+class-01,Buổi học minh họa,fixed,2027-01-12T08:00,,90,P.101
+report-01,Báo cáo thử,task,,2027-01-15T21:00,60,
+meet-02,Họp dự án mẫu,fixed,2027-01-12T14:00,,30,Phòng A

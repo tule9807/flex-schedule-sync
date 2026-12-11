@@ -1,0 +1,10 @@
+node_modules/
+*.log
+*.zip
+.env
+.env.*
+!.env.example
+private/
+browser-profile/
+.DS_Store
+Thumbs.db
